@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nova Careers | RPO roles across London, New York, Paris and Nottingham</title>
+  <meta name="description" content="A fictional Nova careers site for an RPO provider, with static GitHub Pages job listings and individual job pages." />
+  
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        nova: {
+          ink: '#07141C',
+          deep: '#0F2530',
+          slate: '#173442',
+          cyan: '#43D5FF',
+          sky: '#8FEAFF',
+          blue: '#4342E8',
+          violet: '#8D22D8',
+          magenta: '#FF2C93',
+          blush: '#FF8AC2',
+          mist: '#ECFBFF',
+          cloud: '#F6FBFD'
+        }
+      },
+      boxShadow: {
+        glow: '0 0 44px rgba(67, 213, 255, 0.22)',
+        magenta: '0 0 34px rgba(255, 44, 147, 0.18)'
+      }
+    }
+  }
+}
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body {
+    background:
+      radial-gradient(circle at top left, rgba(67,213,255,.16), transparent 31rem),
+      radial-gradient(circle at top right, rgba(255,44,147,.13), transparent 26rem),
+      linear-gradient(180deg, #f6fbfd 0%, #ffffff 42%, #eefbff 100%);
+  }
+  .nova-mesh {
+    background:
+      radial-gradient(circle at 15% 20%, rgba(67,213,255,.32), transparent 16rem),
+      radial-gradient(circle at 80% 15%, rgba(141,34,216,.22), transparent 18rem),
+      radial-gradient(circle at 65% 85%, rgba(255,44,147,.22), transparent 16rem),
+      linear-gradient(135deg, #07141C 0%, #0F2530 45%, #173442 100%);
+  }
+  .glass {
+    background: rgba(255,255,255,.76);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+  }
+  .gradient-text {
+    background: linear-gradient(90deg, #43D5FF, #4342E8, #FF2C93);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+</style>
+
+</head>
+<body class="font-sans text-slate-900 antialiased">
+  
+<header class="sticky top-0 z-50 border-b border-white/60 bg-white/78 backdrop-blur-xl">
+  <div class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-6 lg:px-8">
+    <a href="index.html" class="flex items-center gap-3" aria-label="Nova careers home">
+      <span class="flex h-12 w-36 items-center justify-center rounded-2xl border border-slate-200 bg-white px-3 shadow-sm">
+        <img src="assets/nova-original.png" alt="Nova logo" class="max-h-8 w-auto" />
+      </span>
+      <span class="hidden text-sm font-semibold tracking-wide text-slate-600 sm:inline">Careers</span>
+    </a>
+    <nav class="hidden items-center gap-6 text-sm font-medium text-slate-600 md:flex">
+      <a href="index.html#jobs" class="hover:text-nova-blue">Open roles</a>
+      <a href="index.html#benefits" class="hover:text-nova-blue">Benefits</a>
+      <a href="index.html#process" class="hover:text-nova-blue">Process</a>
+    </nav>
+    <a href="index.html#jobs" class="rounded-full bg-nova-ink px-4 py-2 text-sm font-semibold text-white shadow-glow transition hover:-translate-y-0.5 hover:bg-nova-deep">
+      View jobs
+    </a>
+  </div>
+</header>
+
+  <main>
+    <section class="nova-mesh relative overflow-hidden">
+      <div class="absolute inset-0 opacity-40" aria-hidden="true">
+        <div class="absolute left-1/2 top-10 h-80 w-80 -translate-x-1/2 rounded-full bg-white/10 blur-3xl"></div>
+        <div class="absolute bottom-0 right-12 h-56 w-56 rounded-full bg-nova-magenta/20 blur-3xl"></div>
+      </div>
+      <div class="relative mx-auto grid max-w-7xl gap-12 px-5 py-20 sm:px-6 lg:grid-cols-[1.08fr_.92fr] lg:items-center lg:px-8 lg:py-24">
+        <div>
+          <div class="mb-7 inline-flex items-center gap-3 rounded-full border border-white/15 bg-white/10 px-4 py-2 text-sm font-medium text-white/90 shadow-glow backdrop-blur">
+            <span class="h-2.5 w-2.5 rounded-full bg-nova-cyan shadow-glow"></span>
+            Fictitious RPO careers demo
+          </div>
+          <h1 class="text-5xl font-black tracking-tight text-white sm:text-6xl lg:text-7xl">
+            Build hiring systems that feel <span class="gradient-text">human at scale.</span>
+          </h1>
+          <p class="mt-7 max-w-2xl text-lg leading-8 text-white/78">
+            Nova Talent Solutions partners with ambitious employers to design, run and improve recruitment outsourcing programmes. Explore demo roles across delivery, operations, technology, analysis and enterprise sales.
+          </p>
+          <div class="mt-9 flex flex-col gap-3 sm:flex-row">
+            <a href="#jobs" class="inline-flex items-center justify-center rounded-full bg-white px-6 py-3 text-sm font-bold text-nova-ink shadow-glow transition hover:-translate-y-0.5">
+              Explore open roles
+            </a>
+            <a href="#process" class="inline-flex items-center justify-center rounded-full border border-white/25 px-6 py-3 text-sm font-bold text-white transition hover:bg-white/10">
+              See the process
+            </a>
+          </div>
+        </div>
+        <div class="glass rounded-[2rem] border border-white/60 p-5 shadow-2xl">
+          <div class="rounded-[1.5rem] bg-white p-6">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <p class="text-sm font-semibold uppercase tracking-[0.22em] text-nova-blue">Live vacancies</p>
+                <h2 class="mt-2 text-3xl font-black text-slate-950">Nova roles</h2>
+              </div>
+              <span class="rounded-2xl bg-nova-mist px-4 py-2 text-sm font-bold text-nova-blue">6 roles</span>
+            </div>
+            <div class="mt-7 space-y-3">
+              <a href="jobs/talent-acquisition-manager-london.html" class="flex items-center justify-between rounded-2xl border border-slate-100 bg-slate-50 px-4 py-3 transition hover:border-nova-cyan hover:bg-white hover:shadow-sm"><span><span class="block font-semibold text-slate-950">Talent Acquisition Manager</span><span class="text-sm text-slate-500">London, United Kingdom</span></span><span class="text-nova-blue">→</span></a><a href="jobs/talent-acquisition-manager-new-york.html" class="flex items-center justify-between rounded-2xl border border-slate-100 bg-slate-50 px-4 py-3 transition hover:border-nova-cyan hover:bg-white hover:shadow-sm"><span><span class="block font-semibold text-slate-950">Talent Acquisition Manager</span><span class="text-sm text-slate-500">New York, United States</span></span><span class="text-nova-blue">→</span></a><a href="jobs/operations-manager-paris.html" class="flex items-center justify-between rounded-2xl border border-slate-100 bg-slate-50 px-4 py-3 transition hover:border-nova-cyan hover:bg-white hover:shadow-sm"><span><span class="block font-semibold text-slate-950">Operations Manager</span><span class="text-sm text-slate-500">Paris, France</span></span><span class="text-nova-blue">→</span></a><a href="jobs/java-developer-nottingham.html" class="flex items-center justify-between rounded-2xl border border-slate-100 bg-slate-50 px-4 py-3 transition hover:border-nova-cyan hover:bg-white hover:shadow-sm"><span><span class="block font-semibold text-slate-950">Java Developer</span><span class="text-sm text-slate-500">Nottingham, United Kingdom</span></span><span class="text-nova-blue">→</span></a>
+            </div>
+            <div class="mt-7 grid grid-cols-3 gap-3">
+              <div class="rounded-2xl bg-nova-cloud p-4 text-center">
+                <div class="text-2xl font-black text-slate-950">3</div>
+                <div class="text-xs font-semibold uppercase tracking-wider text-slate-500">Regions</div>
+              </div>
+              <div class="rounded-2xl bg-nova-cloud p-4 text-center">
+                <div class="text-2xl font-black text-slate-950">5</div>
+                <div class="text-xs font-semibold uppercase tracking-wider text-slate-500">Teams</div>
+              </div>
+              <div class="rounded-2xl bg-nova-cloud p-4 text-center">
+                <div class="text-2xl font-black text-slate-950">RPO</div>
+                <div class="text-xs font-semibold uppercase tracking-wider text-slate-500">Focus</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="jobs" class="mx-auto max-w-7xl px-5 py-18 sm:px-6 lg:px-8 lg:py-24">
+      <div class="mb-10 grid gap-6 lg:grid-cols-[.95fr_.65fr] lg:items-end">
+        <div>
+          <p class="text-sm font-bold uppercase tracking-[0.24em] text-nova-blue">Open roles</p>
+          <h2 class="mt-3 text-4xl font-black tracking-tight text-slate-950 sm:text-5xl">Find your next Nova role.</h2>
+          <p class="mt-5 max-w-3xl text-base leading-7 text-slate-600">Every role has its own page, advert content and demo apply link. The whole site is static, so it can be hosted cleanly from one GitHub Pages repository.</p>
+        </div>
+        <div class="rounded-3xl border border-slate-200 bg-white p-4 shadow-sm">
+          <label for="jobSearch" class="sr-only">Search jobs</label>
+          <input id="jobSearch" type="search" placeholder="Search by title, city or team..." class="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm outline-none transition focus:border-nova-cyan focus:bg-white focus:ring-4 focus:ring-nova-cyan/20" />
+        </div>
+      </div>
+      <div id="jobGrid" class="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+        
+<article class="group relative overflow-hidden rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+  <div class="absolute right-0 top-0 h-24 w-24 rounded-bl-full bg-gradient-to-br from-nova-cyan/20 via-nova-blue/10 to-nova-magenta/20"></div>
+  <div class="relative">
+    <div class="mb-5 flex flex-wrap gap-2">
+      <span class="rounded-full border border-slate-200 bg-white/70 px-3 py-1 text-xs font-semibold text-slate-600 shadow-sm">London, United Kingdom</span>
+      <span class="rounded-full border border-slate-200 bg-white/70 px-3 py-1 text-xs font-semibold text-slate-600 shadow-sm">Hybrid</span>
+      <span class="rounded-full border border-slate-200 bg-white/70 px-3 py-1 text-xs font-semibold text-slate-600 shadow-sm">Full-time</span>
+    </div>
+    <p class="text-sm font-semibold uppercase tracking-[0.22em] text-nova-blue">Client Delivery / RPO</p>
+    <h3 class="mt-3 text-2xl font-bold tracking-tight text-slate-950">Talent Acquisition Manager</h3>
+    <p class="mt-4 min-h-24 text-sm leading-6 text-slate-600">Lead a high-performing embedded hiring team for enterprise clients who want faster, fairer and more candidate-centred recruitment.</p>
+    <div class="mt-6 flex items-center justify-between gap-4">
+      <a href="jobs/talent-acquisition-manager-london.html" class="inline-flex items-center rounded-full bg-nova-ink px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-nova-blue">
+        View role <span class="ml-2" aria-hidden="true">→</span>
+      </a>
+      <span class="text-xs font-semibold uppercase tracking-[0.18em] text-slate-400">Manager</span>
+    </div>
+  </div>
+</article>
+
+
+<article class="group relative overflow-hidden rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+  <div class="absolute right-0 top-0 h-24 w-24 rounded-bl-full bg-gradient-to-br from-nova-cyan/20 via-nova-blue/10 to-nova-magenta/20"></div>
+  <div class="relative">
+    <div class="mb-5 flex flex-wrap gap-2">
+      <span class="rounded-full border border-slate-200 bg-white/70 px-3 py-1 text-xs font-semibold text-slate-600 shadow-sm">New York, United States</span>
+      <span class="rounded-full border border-slate-200 bg-white/70 px-3 py-1 text-xs font-semibold text-slate-600 shadow-sm">Hybrid</span>
+      <span class="rounded-full border border-slate-200 bg-white/70 px-3 py-1 text-xs font-semibold text-slate-600 shadow-sm">Full-time</span>
+    </div>
+    <p class="text-sm font-semibold uppercase tracking-[0.22em] text-nova-blue">Client Delivery / RPO</p>
+    <h3 class="mt-3 text-2xl font-bold tracking-tight text-slate-950">Talent Acquisition Manager</h3>
+    <p class="mt-4 min-h-24 text-sm leading-6 text-slate-600">Run embedded hiring delivery for US clients, bringing structure, pace and candidate care to complex recruitment programmes.</p>
+    <div class="mt-6 flex items-center justify-between gap-4">
+      <a href="jobs/talent-acquisition-manager-new-york.html" class="inline-flex items-center rounded-full bg-nova-ink px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-nova-blue">
+        View role <span class="ml-2" aria-hidden="true">→</span>
+      </a>
+      <span class="text-xs font-semibold uppercase tracking-[0.18em] text-slate-400">Manager</span>
+    </div>
+  </div>
+</article>
+
+
+<article class="group relative overflow-hidden rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+  <div class="absolute right-0 top-0 h-24 w-24 rounded-bl-full bg-gradient-to-br from-nova-cyan/20 via-nova-blue/10 to-nova-magenta/20"></div>
+  <div class="relative">
+    <div class="mb-5 flex flex-wrap gap-2">
+      <span class="rounded-full border border-slate-200 bg-white/70 px-3 py-1 text-xs font-semibold text-slate-600 shadow-sm">Paris, France</span>
+      <span class="rounded-full border border-slate-200 bg-white/70 px-3 py-1 text-xs font-semibold text-slate-600 shadow-sm">Hybrid</span>
+      <span class="rounded-full border border-slate-200 bg-white/70 px-3 py-1 text-xs font-semibold text-slate-600 shadow-sm">Full-time</span>
+    </div>
+    <p class="text-sm font-semibold uppercase tracking-[0.22em] text-nova-blue">Operations / RPO Enablement</p>
+    <h3 class="mt-3 text-2xl font-bold tracking-tight text-slate-950">Operations Manager</h3>
+    <p class="mt-4 min-h-24 text-sm leading-6 text-slate-600">Keep Nova’s RPO delivery engine running smoothly across clients, teams and markets by improving process, quality and operational rhythm.</p>
+    <div class="mt-6 flex items-center justify-between gap-4">
+      <a href="jobs/operations-manager-paris.html" class="inline-flex items-center rounded-full bg-nova-ink px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-nova-blue">
+        View role <span class="ml-2" aria-hidden="true">→</span>
+      </a>
+      <span class="text-xs font-semibold uppercase tracking-[0.18em] text-slate-400">Manager</span>
+    </div>
+  </div>
+</article>
+
+
+<article class="group relative overflow-hidden rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+  <div class="absolute right-0 top-0 h-24 w-24 rounded-bl-full bg-gradient-to-br from-nova-cyan/20 via-nova-blue/10 to-nova-magenta/20"></div>
+  <div class="relative">
+    <div class="mb-5 flex flex-wrap gap-2">
+      <span class="rounded-full border border-slate-200 bg-white/70 px-3 py-1 text-xs font-semibold text-slate-600 shadow-sm">Nottingham, United Kingdom</span>
+      <span class="rounded-full border border-slate-200 bg-white/70 px-3 py-1 text-xs font-semibold text-slate-600 shadow-sm">Hybrid</span>
+      <span class="rounded-full border border-slate-200 bg-white/70 px-3 py-1 text-xs font-semibold text-slate-600 shadow-sm">Full-time</span>
+    </div>
+    <p class="text-sm font-semibold uppercase tracking-[0.22em] text-nova-blue">Technology / Platform</p>
+    <h3 class="mt-3 text-2xl font-bold tracking-tight text-slate-950">Java Developer</h3>
+    <p class="mt-4 min-h-24 text-sm leading-6 text-slate-600">Build reliable recruitment technology that helps Nova teams and clients manage hiring work with more speed, insight and consistency.</p>
+    <div class="mt-6 flex items-center justify-between gap-4">
+      <a href="jobs/java-developer-nottingham.html" class="inline-flex items-center rounded-full bg-nova-ink px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-nova-blue">
+        View role <span class="ml-2" aria-hidden="true">→</span>
+      </a>
+      <span class="text-xs font-semibold uppercase tracking-[0.18em] text-slate-400">Mid-level</span>
+    </div>
+  </div>
+</article>
+
+
+<article class="group relative overflow-hidden rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+  <div class="absolute right-0 top-0 h-24 w-24 rounded-bl-full bg-gradient-to-br from-nova-cyan/20 via-nova-blue/10 to-nova-magenta/20"></div>
+  <div class="relative">
+    <div class="mb-5 flex flex-wrap gap-2">
+      <span class="rounded-full border border-slate-200 bg-white/70 px-3 py-1 text-xs font-semibold text-slate-600 shadow-sm">New York, United States</span>
+      <span class="rounded-full border border-slate-200 bg-white/70 px-3 py-1 text-xs font-semibold text-slate-600 shadow-sm">Hybrid</span>
+      <span class="rounded-full border border-slate-200 bg-white/70 px-3 py-1 text-xs font-semibold text-slate-600 shadow-sm">Full-time</span>
+    </div>
+    <p class="text-sm font-semibold uppercase tracking-[0.22em] text-nova-blue">Client Solutions / Transformation</p>
+    <h3 class="mt-3 text-2xl font-bold tracking-tight text-slate-950">Business Analyst</h3>
+    <p class="mt-4 min-h-24 text-sm leading-6 text-slate-600">Turn client hiring challenges into clear requirements, workflows and delivery improvements across Nova’s US RPO programmes.</p>
+    <div class="mt-6 flex items-center justify-between gap-4">
+      <a href="jobs/business-analyst-new-york.html" class="inline-flex items-center rounded-full bg-nova-ink px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-nova-blue">
+        View role <span class="ml-2" aria-hidden="true">→</span>
+      </a>
+      <span class="text-xs font-semibold uppercase tracking-[0.18em] text-slate-400">Associate / Mid-level</span>
+    </div>
+  </div>
+</article>
+
+
+<article class="group relative overflow-hidden rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+  <div class="absolute right-0 top-0 h-24 w-24 rounded-bl-full bg-gradient-to-br from-nova-cyan/20 via-nova-blue/10 to-nova-magenta/20"></div>
+  <div class="relative">
+    <div class="mb-5 flex flex-wrap gap-2">
+      <span class="rounded-full border border-slate-200 bg-white/70 px-3 py-1 text-xs font-semibold text-slate-600 shadow-sm">New York, United States</span>
+      <span class="rounded-full border border-slate-200 bg-white/70 px-3 py-1 text-xs font-semibold text-slate-600 shadow-sm">Hybrid</span>
+      <span class="rounded-full border border-slate-200 bg-white/70 px-3 py-1 text-xs font-semibold text-slate-600 shadow-sm">Full-time</span>
+    </div>
+    <p class="text-sm font-semibold uppercase tracking-[0.22em] text-nova-blue">Growth / Executive</p>
+    <h3 class="mt-3 text-2xl font-bold tracking-tight text-slate-950">Vice President of Sales</h3>
+    <p class="mt-4 min-h-24 text-sm leading-6 text-slate-600">Lead Nova’s US growth strategy, opening enterprise RPO opportunities with ambitious talent leaders and complex hiring organisations.</p>
+    <div class="mt-6 flex items-center justify-between gap-4">
+      <a href="jobs/vice-president-of-sales-new-york.html" class="inline-flex items-center rounded-full bg-nova-ink px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-nova-blue">
+        View role <span class="ml-2" aria-hidden="true">→</span>
+      </a>
+      <span class="text-xs font-semibold uppercase tracking-[0.18em] text-slate-400">Executive</span>
+    </div>
+  </div>
+</article>
+
+      </div>
+      <p id="noResults" class="mt-8 hidden rounded-3xl border border-dashed border-slate-300 bg-white p-8 text-center text-slate-600">No demo roles match that search.</p>
+    </section>
+
+    <section id="benefits" class="bg-white/70 py-18 lg:py-24">
+      <div class="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
+        <div class="grid gap-12 lg:grid-cols-[.8fr_1.2fr] lg:items-start">
+          <div>
+            <p class="text-sm font-bold uppercase tracking-[0.24em] text-nova-blue">Why Nova</p>
+            <h2 class="mt-3 text-4xl font-black tracking-tight text-slate-950">A people business, built with modern delivery discipline.</h2>
+            <p class="mt-5 text-base leading-7 text-slate-600">Nova combines recruitment expertise, operational rigour and smart technology to help clients hire consistently without making candidates feel like case numbers.</p>
+          </div>
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm"><div class="mb-4 h-10 w-10 rounded-2xl bg-gradient-to-br from-nova-cyan/30 via-nova-blue/20 to-nova-magenta/25"></div><p class="font-semibold text-slate-950">Flexible hybrid working designed around trust, collaboration and focus.</p></div><div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm"><div class="mb-4 h-10 w-10 rounded-2xl bg-gradient-to-br from-nova-cyan/30 via-nova-blue/20 to-nova-magenta/25"></div><p class="font-semibold text-slate-950">Inclusive hiring practices and structured assessment for every role.</p></div><div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm"><div class="mb-4 h-10 w-10 rounded-2xl bg-gradient-to-br from-nova-cyan/30 via-nova-blue/20 to-nova-magenta/25"></div><p class="font-semibold text-slate-950">Learning support so you can keep developing your craft.</p></div><div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm"><div class="mb-4 h-10 w-10 rounded-2xl bg-gradient-to-br from-nova-cyan/30 via-nova-blue/20 to-nova-magenta/25"></div><p class="font-semibold text-slate-950">Wellbeing support and space to do high-quality work sustainably.</p></div><div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm"><div class="mb-4 h-10 w-10 rounded-2xl bg-gradient-to-br from-nova-cyan/30 via-nova-blue/20 to-nova-magenta/25"></div><p class="font-semibold text-slate-950">A culture that values clarity, pace, kindness and practical problem-solving.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="mx-auto max-w-7xl px-5 py-18 sm:px-6 lg:px-8 lg:py-24">
+      <div class="mx-auto max-w-3xl text-center">
+        <p class="text-sm font-bold uppercase tracking-[0.24em] text-nova-blue">Application process</p>
+        <h2 class="mt-3 text-4xl font-black tracking-tight text-slate-950">Structured, clear and respectful.</h2>
+        <p class="mt-5 text-base leading-7 text-slate-600">This demo process shows how Nova would present candidate-friendly, fair and consistent assessment steps on a careers site.</p>
+      </div>
+      <div class="mt-12 grid gap-5 md:grid-cols-5">
+        <div class="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm"><div class="mb-4 flex h-10 w-10 items-center justify-center rounded-full bg-nova-ink text-sm font-bold text-white">1</div><h3 class="font-bold text-slate-950">Apply</h3><p class="mt-2 text-sm leading-6 text-slate-600">Send your CV/resume and a short note about what attracts you to the role.</p></div><div class="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm"><div class="mb-4 flex h-10 w-10 items-center justify-center rounded-full bg-nova-ink text-sm font-bold text-white">2</div><h3 class="font-bold text-slate-950">Intro call</h3><p class="mt-2 text-sm leading-6 text-slate-600">A friendly conversation with our hiring team to understand your experience and motivations.</p></div><div class="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm"><div class="mb-4 flex h-10 w-10 items-center justify-center rounded-full bg-nova-ink text-sm font-bold text-white">3</div><h3 class="font-bold text-slate-950">Structured interview</h3><p class="mt-2 text-sm leading-6 text-slate-600">A role-specific interview using consistent questions so every candidate is assessed fairly.</p></div><div class="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm"><div class="mb-4 flex h-10 w-10 items-center justify-center rounded-full bg-nova-ink text-sm font-bold text-white">4</div><h3 class="font-bold text-slate-950">Practical conversation</h3><p class="mt-2 text-sm leading-6 text-slate-600">A scenario, portfolio discussion or technical conversation depending on the role.</p></div><div class="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm"><div class="mb-4 flex h-10 w-10 items-center justify-center rounded-full bg-nova-ink text-sm font-bold text-white">5</div><h3 class="font-bold text-slate-950">Final chat</h3><p class="mt-2 text-sm leading-6 text-slate-600">A chance to meet senior stakeholders, ask questions and make sure the fit feels right both ways.</p></div>
+      </div>
+    </section>
+  </main>
+  
+<footer class="border-t border-slate-200 bg-white/80">
+  <div class="mx-auto flex max-w-7xl flex-col gap-6 px-5 py-10 sm:px-6 lg:flex-row lg:items-center lg:justify-between lg:px-8">
+    <div>
+      <img src="assets/nova-original.png" alt="Nova logo" class="h-8 w-auto" />
+      <p class="mt-3 max-w-xl text-sm text-slate-600">Nova Talent Solutions is a fictional RPO careers demo site created for GitHub Pages. No candidate information is collected.</p>
+    </div>
+    <div class="flex flex-wrap gap-3 text-sm text-slate-500">
+      <a class="hover:text-nova-blue" href="index.html#jobs">Jobs</a>
+      <span aria-hidden="true">·</span>
+      <a class="hover:text-nova-blue" href="index.html#benefits">Benefits</a>
+      <span aria-hidden="true">·</span>
+      <a class="hover:text-nova-blue" href="apply.html">Demo apply page</a>
+    </div>
+  </div>
+</footer>
+
+  <script>
+    const input = document.getElementById('jobSearch');
+    const cards = Array.from(document.querySelectorAll('#jobGrid article'));
+    const noResults = document.getElementById('noResults');
+    input.addEventListener('input', () => {
+      const q = input.value.toLowerCase().trim();
+      let visible = 0;
+      cards.forEach(card => {
+        const match = card.textContent.toLowerCase().includes(q);
+        card.classList.toggle('hidden', !match);
+        if (match) visible++;
+      });
+      noResults.classList.toggle('hidden', visible !== 0);
+    });
+  </script>
+</body>
+</html>

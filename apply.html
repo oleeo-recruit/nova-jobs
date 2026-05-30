@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Apply | Nova Careers Demo</title>
+  <meta name="description" content="Demo apply page for the fictional Nova careers site." />
+  
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        nova: {
+          ink: '#07141C',
+          deep: '#0F2530',
+          slate: '#173442',
+          cyan: '#43D5FF',
+          sky: '#8FEAFF',
+          blue: '#4342E8',
+          violet: '#8D22D8',
+          magenta: '#FF2C93',
+          blush: '#FF8AC2',
+          mist: '#ECFBFF',
+          cloud: '#F6FBFD'
+        }
+      },
+      boxShadow: {
+        glow: '0 0 44px rgba(67, 213, 255, 0.22)',
+        magenta: '0 0 34px rgba(255, 44, 147, 0.18)'
+      }
+    }
+  }
+}
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body {
+    background:
+      radial-gradient(circle at top left, rgba(67,213,255,.16), transparent 31rem),
+      radial-gradient(circle at top right, rgba(255,44,147,.13), transparent 26rem),
+      linear-gradient(180deg, #f6fbfd 0%, #ffffff 42%, #eefbff 100%);
+  }
+  .nova-mesh {
+    background:
+      radial-gradient(circle at 15% 20%, rgba(67,213,255,.32), transparent 16rem),
+      radial-gradient(circle at 80% 15%, rgba(141,34,216,.22), transparent 18rem),
+      radial-gradient(circle at 65% 85%, rgba(255,44,147,.22), transparent 16rem),
+      linear-gradient(135deg, #07141C 0%, #0F2530 45%, #173442 100%);
+  }
+  .glass {
+    background: rgba(255,255,255,.76);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+  }
+  .gradient-text {
+    background: linear-gradient(90deg, #43D5FF, #4342E8, #FF2C93);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+</style>
+
+</head>
+<body class="font-sans text-slate-900 antialiased">
+  
+<header class="sticky top-0 z-50 border-b border-white/60 bg-white/78 backdrop-blur-xl">
+  <div class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-6 lg:px-8">
+    <a href="index.html" class="flex items-center gap-3" aria-label="Nova careers home">
+      <span class="flex h-12 w-36 items-center justify-center rounded-2xl border border-slate-200 bg-white px-3 shadow-sm">
+        <img src="assets/nova-original.png" alt="Nova logo" class="max-h-8 w-auto" />
+      </span>
+      <span class="hidden text-sm font-semibold tracking-wide text-slate-600 sm:inline">Careers</span>
+    </a>
+    <nav class="hidden items-center gap-6 text-sm font-medium text-slate-600 md:flex">
+      <a href="index.html#jobs" class="hover:text-nova-blue">Open roles</a>
+      <a href="index.html#benefits" class="hover:text-nova-blue">Benefits</a>
+      <a href="index.html#process" class="hover:text-nova-blue">Process</a>
+    </nav>
+    <a href="index.html#jobs" class="rounded-full bg-nova-ink px-4 py-2 text-sm font-semibold text-white shadow-glow transition hover:-translate-y-0.5 hover:bg-nova-deep">
+      View jobs
+    </a>
+  </div>
+</header>
+
+  <main class="min-h-[70vh]">
+    <section class="nova-mesh">
+      <div class="mx-auto max-w-4xl px-5 py-20 text-center sm:px-6 lg:px-8">
+        <p class="text-sm font-bold uppercase tracking-[0.24em] text-nova-sky">Demo apply page</p>
+        <h1 class="mt-4 text-5xl font-black tracking-tight text-white">Apply to Nova</h1>
+        <p id="roleName" class="mt-6 text-lg leading-8 text-white/78">This is a non-working application link for the demo careers site.</p>
+      </div>
+    </section>
+    <section class="mx-auto max-w-3xl px-5 py-14 sm:px-6 lg:px-8">
+      <div class="rounded-[2rem] border border-slate-200 bg-white p-8 text-center shadow-sm">
+        <div class="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-full bg-gradient-to-br from-nova-cyan/30 via-nova-blue/20 to-nova-magenta/25 text-2xl">✨</div>
+        <h2 class="text-3xl font-black tracking-tight text-slate-950">This apply link is intentionally inactive.</h2>
+        <p class="mt-5 text-base leading-8 text-slate-600">For a real implementation, replace this page with your ATS application URL, form embed, or role-specific application link. This demo does not collect, submit or store candidate information.</p>
+        <div class="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
+          <a href="index.html#jobs" class="inline-flex items-center justify-center rounded-full bg-nova-ink px-6 py-3 text-sm font-bold text-white shadow-glow transition hover:bg-nova-blue">Back to jobs</a>
+          <a id="backToRole" href="index.html#jobs" class="inline-flex items-center justify-center rounded-full border border-slate-200 px-6 py-3 text-sm font-bold text-slate-800 transition hover:border-nova-cyan hover:text-nova-blue">Back to role</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+<footer class="border-t border-slate-200 bg-white/80">
+  <div class="mx-auto flex max-w-7xl flex-col gap-6 px-5 py-10 sm:px-6 lg:flex-row lg:items-center lg:justify-between lg:px-8">
+    <div>
+      <img src="assets/nova-original.png" alt="Nova logo" class="h-8 w-auto" />
+      <p class="mt-3 max-w-xl text-sm text-slate-600">Nova Talent Solutions is a fictional RPO careers demo site created for GitHub Pages. No candidate information is collected.</p>
+    </div>
+    <div class="flex flex-wrap gap-3 text-sm text-slate-500">
+      <a class="hover:text-nova-blue" href="index.html#jobs">Jobs</a>
+      <span aria-hidden="true">·</span>
+      <a class="hover:text-nova-blue" href="index.html#benefits">Benefits</a>
+      <span aria-hidden="true">·</span>
+      <a class="hover:text-nova-blue" href="apply.html">Demo apply page</a>
+    </div>
+  </div>
+</footer>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const role = params.get('role');
+    const job = params.get('job');
+    if (role) {
+      document.getElementById('roleName').textContent = `Demo application link for ${role}.`;
+    }
+    if (job) {
+      document.getElementById('backToRole').href = `jobs/${job}.html`;
+    }
+  </script>
+</body>
+</html>
